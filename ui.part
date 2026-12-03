@@ -1,0 +1,9 @@
+regions:{all:{ar:"الكل",en:"All",fr:"Tous",es:"Todos",hi:"सभी"},ar:{ar:"العالم العربي",en:"Arab world",fr:"Monde arabe",es:"Mundo árabe",hi:"अरब जगत"},am:{ar:"الأمريكيتان",en:"Americas",fr:"Amériques",es:"Américas",hi:"अमेरिका"},eu:{ar:"أوروبا",en:"Europe",fr:"Europe",es:"Europa",hi:"यूरोप"},as:{ar:"آسيا",en:"Asia",fr:"Asie",es:"Asia",hi:"एशिया"}},
+ui:{title:{ar:"خريطة الأثرياء",en:"Billionaire Map",fr:"Carte des milliardaires",es:"Mapa de multimillonarios",hi:"अरबपति मानचित्र"},
+note:{ar:"بيانات عامة فقط، بتأخير 5 ساعات، مع ذكر المصدر. لا توجد بيانات طيران حية.",en:"Public data only, 5-hour delay, sources shown. No live flight data.",fr:"Données publiques uniquement, délai de 5 h, sources citées. Pas de vol en direct.",es:"Solo datos públicos, retraso de 5 h, con fuentes. Sin vuelos en vivo.",hi:"केवल सार्वजनिक डेटा, 5 घंटे की देरी, स्रोत सहित। कोई लाइव उड़ान डेटा नहीं।"},
+base:{ar:"المقر العام المعلن",en:"Publicly known base",fr:"Siège public connu",es:"Sede pública conocida",hi:"सार्वजनिक ठिकाना"},
+src:{ar:"المصادر",en:"Sources",fr:"Sources",es:"Fuentes",hi:"स्रोत"},
+jet:{ar:"الطائرة (سجل FAA)",en:"Aircraft (FAA registry)",fr:"Avion (registre FAA)",es:"Avión (registro FAA)",hi:"विमान (FAA)"},
+nojet:{ar:"لم تُتحقق بعد",en:"Not yet verified",fr:"Non vérifié",es:"Sin verificar",hi:"सत्यापित नहीं"},
+news:{ar:"الأخبار (قريباً: RSS عام)",en:"News (soon: public RSS)",fr:"Actualités (bientôt : RSS public)",es:"Noticias (pronto: RSS público)",hi:"समाचार (जल्द: सार्वजनिक RSS)"},
+delay:{ar:"تأخير 5 ساعات",en:"5-hour delay",fr:"Délai 5 h",es:"Retraso 5 h",hi:"5 घंटे की देरी"}}
